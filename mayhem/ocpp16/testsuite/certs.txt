@@ -1,0 +1,2 @@
+[2,"1","GetInstalledCertificateIds",{"certificateType":"CentralSystemRootCertificate"}]
+[2,"2","DeleteCertificate",{"certificateHashData":{"hashAlgorithm":"SHA256","issuerNameHash":"aa","issuerKeyHash":"bb","serialNumber":"01"}}]

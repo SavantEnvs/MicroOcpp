@@ -1,0 +1,2 @@
+[2,"1","RequestStartTransaction",{"evseId":1,"remoteStartId":1,"idToken":{"idToken":"tag1","type":"ISO14443"}}]
+[2,"2","RequestStopTransaction",{"transactionId":"abc"}]

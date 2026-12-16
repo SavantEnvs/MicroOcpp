@@ -1,0 +1,5 @@
+[2,"1","TriggerMessage",{"requestedMessage":"StatusNotification","connectorId":1}]
+[2,"2","ChangeAvailability",{"connectorId":1,"type":"Inoperative"}]
+[2,"3","UnlockConnector",{"connectorId":1}]
+[2,"4","Reset",{"type":"Soft"}]
+[2,"5","DataTransfer",{"vendorId":"v","messageId":"m","data":"d"}]

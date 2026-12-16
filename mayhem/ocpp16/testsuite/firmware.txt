@@ -1,0 +1,2 @@
+[2,"1","UpdateFirmware",{"location":"ftp://example.com/fw.bin","retrieveDate":"2030-01-01T00:00:00.000Z"}]
+[2,"2","GetDiagnostics",{"location":"ftp://example.com/"}]

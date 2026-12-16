@@ -1,0 +1,5 @@
+[2,"1","InstallCertificate",{"certificateType":"CSMSRootCertificate","certificate":"-----BEGIN CERTIFICATE-----\nMIIBfuzz\n-----END CERTIFICATE-----"}]
+[2,"2","InstallCertificate",{"certificateType":"V2GRootCertificate","certificate":"second"}]
+[2,"3","GetInstalledCertificateIds",{"certificateType":["CSMSRootCertificate","V2GRootCertificate","MORootCertificate"]}]
+[2,"4","GetInstalledCertificateIds",{}]
+[2,"5","DeleteCertificate",{"certificateHashData":{"hashAlgorithm":"SHA256","issuerNameHash":"aabb","issuerKeyHash":"ccdd","serialNumber":"0102"}}]

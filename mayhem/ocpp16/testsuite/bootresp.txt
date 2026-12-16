@@ -1,0 +1,2 @@
+[3, "1", {"currentTime": "2023-01-01T00:00:00.000Z", "interval": 300, "status": "Accepted"}]
+[4, "2", "GenericError", "desc", {}]

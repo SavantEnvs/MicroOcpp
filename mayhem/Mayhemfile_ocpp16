@@ -1,0 +1,9 @@
+project: savantenvs/MicroOcpp
+target: ocpp16
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ocpp16/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ocpp16
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,1 @@
+[2,"1","GetBaseReport",{"requestId":1,"reportBase":"FullInventory"}]

@@ -1,0 +1,3 @@
+[2,"1","SetChargingProfile",{"connectorId":0,"csChargingProfiles":{"chargingProfileId":1,"stackLevel":0,"chargingProfilePurpose":"ChargePointMaxProfile","chargingProfileKind":"Absolute","chargingSchedule":{"startSchedule":"2023-01-01T00:00:00.000Z","chargingRateUnit":"A","chargingSchedulePeriod":[{"startPeriod":0,"limit":16,"numberPhases":3},{"startPeriod":3600,"limit":20,"numberPhases":3}]}}}]
+[2,"2","GetCompositeSchedule",{"connectorId":1,"duration":86400,"chargingRateUnit":"W"}]
+[2,"3","ClearChargingProfile",{"id":1}]

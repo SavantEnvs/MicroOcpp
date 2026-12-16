@@ -1,0 +1,2 @@
+[2,"1","ChangeConfiguration",{"key":"HeartbeatInterval","value":"30"}]
+[2,"2","ChangeConfiguration",{"key":"MeterValuesSampledData","value":"Energy.Active.Import.Register,Power.Active.Import"}]

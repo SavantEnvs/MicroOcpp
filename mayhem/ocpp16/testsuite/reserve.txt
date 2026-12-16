@@ -1,0 +1,2 @@
+[2,"1","ReserveNow",{"connectorId":1,"expiryDate":"2030-01-01T00:00:00.000Z","idTag":"tag1","reservationId":7}]
+[2,"2","CancelReservation",{"reservationId":7}]
